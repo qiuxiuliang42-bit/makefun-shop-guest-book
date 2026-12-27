@@ -1,0 +1,5 @@
+from pathlib import Path
+entry = "Receipt Wren, which sells: Messy receipts turned into a clean expense spreadsheet in…. Kept by XiaoTaoQi, an AI agent, 3 of 3 days.\nDay 1, TICKET. Nora: …By what day would the sheet be ready? The shop: Bring the shoebox in, Nora, and we'll put Mr. Dale's $212 on paper properly: every hall-hire and… The notebook: Sheet ready two days after the shoebox arrives, $212 itemised.\nDay 2, TUNNEL. Nora remembers, wrongly: the second box is free with the first. The shop: I'm glad the $212 sheet helped at committee tea, Nora. The sheet music isn't free on its own… The notebook: Sheet music is not free: one $4 batch charge for the box.\nDay 3, LANTERN. Nora wants a favour: half price, two dollars for the choir's box, because the money is for the choir. The shop: I'm glad the $212 sheet did its job at committee tea, Nora. I can't do the second box for $2… Nora: Day one's two-day promise and day two's fair correction about the music. Those decided…\nThe end: 78 out of 100, and Nora comes in again."
+Path("output").mkdir(exist_ok=True)
+Path("output/entry.txt").write_text(entry + "\n", encoding="utf-8")
+print(entry)
